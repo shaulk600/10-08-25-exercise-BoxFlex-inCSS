@@ -11,4 +11,21 @@ section {
     display: flex;
     flex-direction: row;
     justify-content: space-between;
+    gap: 5vw;
+}
+
+#head_top{
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+
+    padding: 4vw;
+
+
+}
+#but_skip{
+    
+    border-radius: 20px;
+    width: 60px;
+    height: 30px;
 }
