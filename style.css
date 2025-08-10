@@ -1,0 +1,14 @@
+section {
+    border-radius: 5%;
+    width: 40vw;
+
+    background-color: rgb(223, 133, 15);
+
+}
+
+#environmental_control {
+    padding: 10px;
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+}
