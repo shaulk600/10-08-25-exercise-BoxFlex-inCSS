@@ -1,30 +1,39 @@
+body {
+    width: 100vw;
+    height: 100vh;
+}
+
 section {
-    width: 40vw;
+    border: 1px solid black;
+
+    width: 40%;
     border-radius: 5%;
     background-color: rgba(44, 20, 221, 1);
 
-    justify-content: center;
-
     display: flex;
     flex-direction: column;
-    justify-content: space-between;
+
     justify-content: center;
+    align-items: center;
 }
 
 /* class forobj of section */
 .environmental_control {
 
     border: 1px solid;
+
+    width: 90%;
+
     margin: 1vw;
     padding: 1vw;
 
     display: flex;
     /* flex-direction: row; */
+    
+    /* שיהיה בצד ימין ושמאל של אלמנט */
     justify-content: space-between;
-    justify-content: center;
-
-    width: 90%;
-    /* gap: 5vw; */
+    /* שיהיה באמצע האלמנט מלמעלה למטה */
+    align-items: center;
 }
 
 #head_top {
@@ -42,10 +51,12 @@ section {
 }
 
 #body_of_web {
+    border: 1px solid black;
     /* זה בשביל שכל אייטם יהיה במקומו אז שמתי גבול 80 */
-    width: 80%;
+    width: 95%;
     display: flex;
     flex-direction: column;
+    align-items: center;
     gap: 20px;
 
 
@@ -75,7 +86,7 @@ section {
     border-bottom-right-radius: 10%;
 }
 
-.end_page{
+.end_page {
     /* border: 2px solid black; */
     display: flex;
     flex-direction: column;
