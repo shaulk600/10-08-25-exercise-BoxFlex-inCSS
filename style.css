@@ -1,32 +1,36 @@
 section {
-    border-radius: 5%;
-
-    justify-content: center;
     width: 40vw;
-
+    border-radius: 5%;
     background-color: rgba(44, 20, 221, 1);
 
+    justify-content: center;
+
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    justify-content: center;
 }
 
 /* class forobj of section */
 .environmental_control {
 
+    border: 1px solid;
     margin: 1vw;
     padding: 1vw;
+
     display: flex;
-    flex-direction: row;
+    /* flex-direction: row; */
     justify-content: space-between;
     justify-content: center;
-    gap: 5vw;
+
+    width: 90%;
+    /* gap: 5vw; */
 }
 
-/* #head_top{
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
+#head_top {
+    padding-right: 4vw;
+}
 
-    padding: 4vw;
-} */
 #h1_top {
     font-size: xx-large;
 }
@@ -39,11 +43,11 @@ section {
 
 #body_of_web {
     /* זה בשביל שכל אייטם יהיה במקומו אז שמתי גבול 80 */
-    width: 80%; 
+    width: 80%;
     display: flex;
     flex-direction: column;
-    gap: 5vh;
-    
+    gap: 20px;
+
 
 }
 
@@ -55,10 +59,27 @@ section {
 
     display: flex;
     justify-content: space-between;
-    padding: 5%;
+    padding-left: 5%;
+    /* padding-right: 5%; */
 
 }
 
+.text_item {
+    width: 70%;
+    height: 124px;
+}
+
 .item_poto {
-    border-bottom-right-radius: 5%;
+    width: 143px;
+    height: 143px;
+    border-bottom-right-radius: 10%;
+}
+
+.end_page{
+    /* border: 2px solid black; */
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+    margin-bottom: 1px;
 }
