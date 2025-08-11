@@ -20,7 +20,7 @@ section {
 /* class forobj of section */
 .environmental_control {
 
-    border: 1px solid;
+    /* border: 1px solid; */
 
     width: 90%;
 
@@ -29,29 +29,27 @@ section {
 
     display: flex;
     /* flex-direction: row; */
-    
+
     /* שיהיה בצד ימין ושמאל של אלמנט */
     justify-content: space-between;
     /* שיהיה באמצע האלמנט מלמעלה למטה */
     align-items: center;
 }
 
-#head_top {
-    padding-right: 4vw;
-}
-
-#h1_top {
+#head_top>#top-design>#h1_top {
     font-size: xx-large;
 }
 
-#but_skip {
+#head_top>#but_skip {
+    border: 1px solid black;
     border-radius: 20px;
     width: 10vw;
     height: 30px;
 }
 
 #body_of_web {
-    border: 1px solid black;
+    /* border: 1px solid black; */
+
     /* זה בשביל שכל אייטם יהיה במקומו אז שמתי גבול 80 */
     width: 95%;
     display: flex;
@@ -59,35 +57,41 @@ section {
     align-items: center;
     gap: 20px;
 
-
+    overflow-y: auto;
 }
 
 .item {
-
-    width: 100%;
+    width: 90%;
+    /* border: 1px solid black; */
     background-color: rgba(67, 45, 236, 1);
     border-radius: 20px;
 
     display: flex;
     justify-content: space-between;
     padding-left: 5%;
-    /* padding-right: 5%; */
-
 }
 
-.text_item {
+.item>.box_text_item {
+    height: 124px;
+}
+
+.item>.box_text_item>.text_item {
     width: 70%;
     height: 124px;
 }
 
-.item_poto {
+.item>.item_poto {
     width: 143px;
     height: 143px;
     border-bottom-right-radius: 10%;
 }
 
 .end_page {
+
     /* border: 2px solid black; */
+
+    margin-top: 5px;
+
     display: flex;
     flex-direction: column;
     align-items: center;
